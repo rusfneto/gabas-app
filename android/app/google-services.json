@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "642155810132",
+    "project_id": "gaba-b59f7",
+    "storage_bucket": "gaba-b59f7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:642155810132:android:52b0d35dfb093eac2e8cc1",
+        "android_client_info": {
+          "package_name": "com.br.appgaba.appgaba"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChNf4ZncL_zyYO7pT8KQOOHRfHIFdXMB4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
